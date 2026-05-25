@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+U:wght@100..900&display=swap');
+
+* { font-family: "M PLUS U"; color: #ddd; }
+
+body { 
+    background: #1a1a1e;
+    width: 50vw;
+    margin-left: 25vw;
+    text-align: center;
+    height: min-content;
+    margin-top: auto;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    display: block;
+}
